@@ -19,7 +19,15 @@ Le lettere servono quindi a specificare come calcolare certe quantità, in quest
 
 #### ESEMPIO 1
 
-Calcoliamo il valore dell'espressione $1-x$ dopo aver sostituito alla lettera $x$ il valore $+5$. La sostituzione trasforma l'espressione letterale in espressione numerica: $1 - (+5) \longrightarrow 1 -5 \longrightarrow -4$.     $\bullet$
+Calcoliamo il valore dell'espressione $1-x$ dopo aver sostituito alla lettera $x$ il valore $+5$. La sostituzione trasforma l'espressione letterale in espressione numerica:
+
+a) $1 - x,\; \{x = +5\}$;
+
+b) $1 - (+5)$;
+
+c) $1 - 5$;
+
+d) $-4$.      $\bullet$
 
 
 
