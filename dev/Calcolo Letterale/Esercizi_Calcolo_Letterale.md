@@ -232,7 +232,6 @@ a) Risolvi i punti a.1) e a.3) dell'esercizio con la sequenza di comandi GEOGEBR
 2. $\dfrac{5}{3} \cdot b \cdot \left( -4 \right) \cdot a$ &#9166; . 
 
 
-
 ### ESERCIZIO 2.2 - Dalle parole alle espressioni I
 
 Per ciascuno dei seguenti problemi individua le quantità di cui si parla nel testo scegliendo un nome significativo, la loro unità di misura ed il valore e scrivi l'espressione letterale che fornisce la soluzione di ogni problema. L'espressione richiesta dovrà contenere una lettera che indica la quantità contenuta nel testo da cui dipende la soluzione.
@@ -420,7 +419,7 @@ $$
 
 ### ESERCIZIO 3.1 - Somme di monomi
 
-a) Scrivi l'espressione che corrisponde alla somma dei monomi seguenti e semplifica il risultato se possibile.
+a) Per ogni esercizio, scrivi l'espressione che corrisponde alla somma dei tre monomi proposti e semplifica il risultato se possibile.
 
 1. $\dfrac{1}{2}x$;      $-3x$;      $7x$;
 
@@ -440,27 +439,33 @@ a) Risolvi il punto a.2) dell'esercizio con il comando GEOGEBRA: $a: \dfrac{1}{2
 
 a) Calcola i seguenti prodotti di monomi e scrivi il risultato in forma normale. 
 
-1. $2ab\,\cdotp\left(-3a^{2}b\right)$     ;$-a^{2}bc\,\cdotp\left(-2ab^{2}\right)$;  
+1. $2ab\,\cdotp\left(-3a^{2}b\right)$;
 
-2. $2a^{2}\,\cdotp\left(-4a^{5}b^{3}\right)$;     $-4xy^{3}\,\cdotp\dfrac{1}{2}x^{3}y^{2}$;  
+2. $-a^{2}bc\,\cdotp\left(-2ab^{2}\right)$;  
 
-b) Calcola i seguenti prodotti di monomi e scrivi il risultato in forma normale. 
+3. $2a^{2}\,\cdotp\left(-4a^{5}b^{3}\right)$;
+
+4. $-4xy^{3}\,\cdotp\dfrac{1}{2}x^{3}y^{2}$;  
+
+b) Calcola il seguente prodotto di monomi e scrivi il risultato in forma normale. 
 
 1. $-4a^{5}b^{3}\,\cdotp\left(-ab^{3}\right)\,\cdotp\dfrac{3}{2}a^{2}b^{2}$  
 
-c) Tra i monomi seguenti, quali sono uguali? quali sono simili?
+c) Tra i seguenti 4 monomi quali sono uguali? quali sono simili?
 
-1. $2ab\,\cdotp\left(-3a^{2}b\right)$;    2. $-a^{2}bc\,\cdotp\left(-2ab^{2}\right)$;     3. $3a^{2}\,\cdotp\left(-2ab^{2}\right)$;    4. $-4xy^{3}\,\cdotp\dfrac{1}{2}x^{3}y^{2}$;  
+1. $2ab\,\cdotp\left(-3a^{2}b\right)$;      2. $-a^{2}bc\,\cdotp\left(-2ab^{2}\right)$;       3. $3a^{2}\,\cdotp\left(-2ab^{2}\right)$;     4. $-4xy^{3}\,\cdotp\dfrac{1}{2}x^{3}y^{2}$;  
+
+
 
 ### ESERCIZIO 3.3 - Somme e prodotti di monomi
 
-a) Individua **quanti e quali** monomi in forma normale ed operazioni tra di loro contiene ciascuna delle espressioni letterali seguenti e, se possibile, scrivi i monomi in forma normale e semplificale.
+a) Individua **quanti e quali** monomi in forma normale ed operazioni tra di loro contiene ciascuna delle espressioni letterali seguenti e, se possibile, scrivi i monomi in forma normale e semplifica.
 
 1. $a^{2}x\,\cdotp\left(\dfrac{1}{2}x\right)+\left(\dfrac{1}{2}ax\right)\,\cdotp\left(\dfrac{3}{2}a\right)-\dfrac{2}{3}a^{2}x^{2}$; 
 2. $\left(-2x\right)\left(-\dfrac{1}{2}y\right)+\left(-2y\right)x+xy+y\left(-x\right)+2xy+y\left(-x\right)$;
 3. $x^{2}+7x^{2}-2\left(-x^{2}\right)+2\left(-4\right)x^{2}+2x^{2}-2x^{2}+x^{2}-x\left(2x\right)+4x^{2}-2\left(2x^{2}\right)$.
 
-b) Individua **quanti e quali** monomi in forma normale ed operazioni contiene ciascuna delle espressioni letterali seguenti e, se possibile, scrivi i monomi in forma normale e semplificale.
+b) Individua **quanti e quali** monomi in forma normale ed operazioni contiene ciascuna delle espressioni letterali seguenti e, se possibile, scrivi i monomi in forma normale e semplifica.
 
 1.  $ab\left(-\dfrac{1}{2}\right)a^{2}$;
 2.  $abcde \cdot \dfrac{5}{2 \cdot 3}$;
@@ -477,7 +482,7 @@ a) Risolvi il punto a.1) dell'esercizio con l'istruzione GEOGEBRA:  $a^{2}  \cdo
 
 Il rapporto (la divisione) tra due monomi è un monomio solo se i due monomi da dividere contengono lettere che è possibile semplificare e nella frazione ridotta ai minimi termini non sono più presenti lettere al denominatore.
 
-Se questo non succede il rapporto tra i due monomi **non** è un monomio ma una espressione letterale detta ***frazione algebrica***. La forma canonica di una frazione algebrica è data dal rapporto tra due monomi in forma canonica o da un numero che moltiplica il rapporto tra due monomi entrambi con parte numerica intera.
+Se questo non succede, il rapporto tra i due monomi **non** è un monomio ma una espressione letterale detta ***frazione algebrica***. La forma canonica di una frazione algebrica è data dal rapporto tra due monomi in forma canonica o da un numero che moltiplica il rapporto tra due monomi entrambi con parte numerica intera.
 
 #### ESEMPIO 1
 
@@ -513,15 +518,15 @@ Anche un singolo monomio può essere considerato una frazione algebrica (con al 
 
 a) Calcola, se esiste, il monomio risultato dei rapporti seguenti. Nel caso non esista, semplifica, riducendo ai minimi termini, la frazione algebrica risultante.
 
-1. $ax:a$;     $-\dfrac{1}{4}ax:a$;     $a:\dfrac{1}{4}$;
-2. ^*^  $\dfrac{-\dfrac{1}{4}ax}{a}$;     $\dfrac{1}{7a^2b}\cdot ab^2$;      $\dfrac{5}{2}a^4x:a^3x^2$;
-3. $4a^5b^3 : (-ab^3)$;     $-\dfrac{3}{4}a^2b^5:(-\dfrac{1}{4}a^2b^3)$;     $\dfrac{\dfrac{1}{2}ab^3}{-2^2b^3}$;
-4. ^*^  $\dfrac{5x^2y}{10x^3y}$;     $\dfrac{7a^2x}{a^2x^2}$;     $-\dfrac{4bx^2}{6b}$.
+1. $ax:a$;       $-\dfrac{1}{4}ax:a$;       $a:\dfrac{1}{4}$;
+2. ^*^  $\dfrac{-\dfrac{1}{4}ax}{a}$;       $\dfrac{1}{7a^2b}\cdot ab^2$;        $\dfrac{5}{2}a^4x:a^3x^2$;
+3. $4a^5b^3 : (-ab^3)$;       $-\dfrac{3}{4}a^2b^5:(-\dfrac{1}{4}a^2b^3)$;       $\dfrac{\dfrac{1}{2}ab^3}{-2^2b^3}$;
+4. ^*^  $\dfrac{5x^2y}{10x^3y}$;       $\dfrac{7a^2x}{a^2x^2}$;       $-\dfrac{4bx^2}{6b}$.
 
 b) Scrivi il coefficiente della potenza di $x$ per ciascuno dei monomi seguenti. 
 
-1. $\dfrac{5}{2}a^4x$;     $a^3x^2$;     $-ax^3a^2$;     $-\dfrac{a^2x^2}{3}$;
-2. ^*^  $-2ax \cdot (-3)abx$;    $ax\left(-\dfrac{1}{2}\right)a^{2}$.
+1. $\dfrac{5}{2}a^4x$;       $a^3x^2$;       $-ax^3a^2$;       $-\dfrac{a^2x^2}{3}$;
+2. ^*^  $-2ax \cdot (-3)abx$;        $ax\left(-\dfrac{1}{2}\right)a^{2}$.
 
 
 
@@ -659,7 +664,7 @@ a) Scrivi il polinomio risultato dei prodotti seguenti.
 
 1. $6(x^{2}-2y)$;
 
-2. $$-2 \cdot (-3xy+2)$;
+2. $-2 \cdot (-3xy+2)$;
 
 3. $(x+a)a$;
 
@@ -920,7 +925,7 @@ b) Scrivi le espressioni letterali ottenute sostituendo alle lettere indicate tr
 
 La scomposizione in fattori di polinomi è utile nella semplificazione delle frazioni algebriche. Una **frazione algebrica** è un rapporto tra un polinomio ed un monomio o tra due polinomi. Ad esempio le seguenti sono tutte frazioni algebriche
 
-$\dfrac{x - 1}{x +1}$;    $\dfrac{x - 1}{y - 1}$;    $\dfrac{ax - 1}{ax}$;     $\dfrac{2ax^2}{x - 1}$. 
+$\dfrac{x - 1}{x +1}$;      $\dfrac{x - 1}{y - 1}$;      $\dfrac{ax - 1}{ax}$;       $\dfrac{2ax^2}{x - 1}$. 
 
  A volte è possibile, come per le frazioni, scrivere il rapporto in una forma più semplice (forma in cui i polinomi hanno un grado più basso); questo accade se i polinomi al numeratore ed al denominatore possono essere scomposti in fattori se ci sono dei fattori in comune che quindi si possono semplificare, come nell'esempio seguente.
 

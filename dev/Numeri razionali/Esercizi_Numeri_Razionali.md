@@ -226,8 +226,10 @@ b) $-\dfrac{1}{3},\dfrac{11}{6},-\dfrac{9}{8},+\dfrac{2}{3},-\dfrac{6}{5},+\dfra
 
 a) Scrivi le seguenti espressioni, contenenti divisioni in forma lineare, in espressioni contenenti frazioni.
 
-1. $1 - (4-1):2 \cdot 5$;    $1 - 4 - 1:2 \cdot 5$
-2. $1 - 2 : (4-1) \cdot 5$;    $(1 - 2) : (4 - 1) \cdot (7 + 3)$
+1. $1 - (4-1):2 \cdot 5$;
+2. $1 - 4 - 1:2 \cdot 5$
+3. $1 - 2 : (4-1) \cdot 5$;
+4. $(1 - 2) : (4 - 1) \cdot (7 + 3)$
 
 b) Scrivi i seguenti rapporti come frazioni in forma canonica.
 
@@ -302,11 +304,17 @@ Ad esempio $230,45$ è uguale a $\dfrac{230,45 \cdot 100}{100}$ cioè $\dfrac{23
 
 ### ESERCIZIO 2.1 - Frazioni equivalenti e riduzione ai minimi termini
 
-a) Utilizzando la definizione, stabilisci se le seguenti coppie di frazioni sono fra loro equivalenti ed individua quali frazioni sono maggiori di $1$.  
+a) Utilizzando la definizione, stabilisci se le frazioni di ognuna delle coppie seguenti sono fra loro equivalenti.
 
-$[\dfrac{4}{5},\dfrac{8}{10}]$;     $[\dfrac{6}{2},\dfrac{10}{4}]$;     $[\dfrac{0}{15},\dfrac{2}{30}]$;     $[\dfrac{1}{8},\dfrac{2}{9}]$;     $[\dfrac{0}{20},\dfrac{0}{40}]$;  
+1. $\dfrac{4}{5}$,  $\dfrac{8}{10}$;
+2. $\dfrac{6}{2}$,  $\dfrac{10}{4}$;
+3. $\dfrac{0}{15}$,  $\dfrac{2}{30}$;
+4. $\dfrac{1}{8}$,  $\dfrac{2}{9}$;
+5. $\dfrac{0}{20}$,  $\dfrac{0}{40}$. 
 
 b) Riduci ai minimi termini le frazioni del punto a). 
+
+c) Individua quali frazioni del punto a) sono maggiori di $1$. 
 
 #### Esempio di Soluzione
 
@@ -343,9 +351,9 @@ a) Calcola i seguenti prodotti di frazioni.
 
 a) Trasforma le seguenti frazioni in forma decimale scrivendo il risultato con tre cifre decimali dopo la virgola
 
-1. $\dfrac{3}{2},\dfrac{4}{8},\dfrac{8}{3},\dfrac{7}{7},\dfrac{15}{4};$
+1. $\dfrac{3}{2}$,    $\dfrac{4}{8}$,    $\dfrac{8}{3}$,    $\dfrac{7}{7}$,    $\dfrac{15}{4}$;
 
-2. $-\dfrac{1}{3},\dfrac{11}{6},-\dfrac{9}{8},+\dfrac{2}{3},-\dfrac{6}{5},+\dfrac{4}{3}.$  
+2. $-\dfrac{1}{3}$,    $\dfrac{11}{6}$,    $-\dfrac{9}{8}$,    $+\dfrac{2}{3}$,    $-\dfrac{6}{5}$,    $+\dfrac{4}{3}$.  
 
 b) Trasforma i seguenti numeri decimali in frazioni.
 
@@ -539,15 +547,26 @@ Passi da seguire per trovare la soluzione per la prima coppia di frazioni del pu
 
 ### ESERCIZIO 4.2 - Somma algebrica di frazioni
 
-Calcola le seguenti somme algebriche.
+a) Calcola le seguenti somme algebriche.
 
-a) $\dfrac{1}{2}+\dfrac{3}{2}$;     $\dfrac{4}{5}+\dfrac{6}{5}-\dfrac{20}{5}$;      $\dfrac{2}{3}-\dfrac{5}{3}+\dfrac{2}{3}+\dfrac{5}{3}$;   
+1. $\dfrac{1}{2}+\dfrac{3}{2}$;
+2. $\dfrac{4}{5}+\dfrac{6}{5}-\dfrac{20}{5}$;
+3. $\dfrac{2}{3}-\dfrac{5}{3}+\dfrac{2}{3}+\dfrac{5}{3}$;   
 
-b) $\dfrac{1}{2}-\dfrac{3}{5}$;     $\dfrac{1}{5}+\dfrac{2}{3}$;     $\dfrac{1}{6}-\dfrac{1}{2}$;  
+b) Calcola le seguenti somme algebriche.
 
-c) $\dfrac{2}{3}-\dfrac{3}{2}$;     $\dfrac{4}{5}+5$;     $-5-\dfrac{7}{8}$;     $2-\dfrac{1}{4}$;     $2+\dfrac{1}{4}$;     $\dfrac{2}{3}+\dfrac{1}{8}-1$;   
+1.  $\dfrac{1}{2}-\dfrac{3}{5}$;
+2. $\dfrac{1}{5}+\dfrac{2}{3}$;
+3. $\dfrac{1}{6}-\dfrac{1}{2}$;  
 
-d) $-\dfrac{8}{3}+5-\dfrac{2}{5}$;     $12-\dfrac{1}{3}-\dfrac{1}{9}$.
+c) Calcola le seguenti somme algebriche.
+
+1. $\dfrac{2}{3}-\dfrac{3}{2}$;
+2. $\dfrac{4}{5}+5$;
+3. $-5-\dfrac{7}{8}$;
+4. $2-\dfrac{1}{4}$;
+5. $-\dfrac{8}{3}+5-\dfrac{2}{5}$;
+6. $12-\dfrac{1}{3}-\dfrac{1}{9}$.
 
 
 
@@ -716,8 +735,10 @@ Costruiamo ora un nodo nel livello immediatamente superiore a quello delle fogli
 a) Calcola i seguenti quozienti di frazioni.
 
 1.  $\dfrac{1}{2} : \dfrac{1}{4}$;     $\dfrac{5}{3} : \dfrac{1}{9}$;     $\dfrac{3}{2} : 10$.
-2.  $-\dfrac{8}{3} : \left(-\dfrac{15}{12}\right)$;     $\dfrac{7}{10} : \left(-\dfrac{20}{21}\right)$;
-3.  $\dfrac{2}{5}:4$;    $\left(-1\right):\left(-5\right)$.
+2.  $-\dfrac{8}{3} : \left(-\dfrac{15}{12}\right)$;
+3.  $\dfrac{7}{10} : \left(-\dfrac{20}{21}\right)$;
+4.  $\dfrac{2}{5}:4$;
+5.  $\left(-1\right):\left(-5\right)$.
 
 b) Calcola il valore delle seguenti espressioni.
 
@@ -993,10 +1014,10 @@ Le potenze con le frazioni si possono calcolare in due modi diversi con gli stes
 
 a) Calcola il valore delle seguenti potenze.
 
-1) $\left(\dfrac{3}{4}\right)^{2}$;    $\left(\dfrac{2}{3}\right)^{4}$;     $\left(\dfrac{1}{2}\right)^{5}$;     $\left(\dfrac{3}{2}\right)^{0}.$
-2) $\dfrac{3}{4}^{2}$;     $\dfrac{2}{3}^{4}$;     $\dfrac{1}{2^{5}}$;     $\dfrac{3^{0}}{2^{0}}$.
-3) $\left(-\dfrac{3}{4}\right)^{2}$;    $\left(-\dfrac{2}{3}\right)^{4}$;     $\left(-\dfrac{1}{2}\right)^{5}$;     $\left(-\dfrac{3}{2}\right)^{0}$.
-4) $\left(1-\dfrac{1}{2}\right)^{2}$;     $\left(2-\dfrac{5}{4}\right)^{0}$;     $\left(\dfrac{3}{2}-\dfrac{6}{4}\right)^{2}$.
+1) $\left(\dfrac{3}{4}\right)^{2}$;      $\left(\dfrac{2}{3}\right)^{4}$;       $\left(\dfrac{1}{2}\right)^{5}$;       $\left(\dfrac{3}{2}\right)^{0}.$
+2) $\dfrac{3}{4}^{2}$;       $\dfrac{2}{3}^{4}$;       $\dfrac{1}{2^{5}}$;       $\dfrac{3^{0}}{2^{0}}$.
+3) $\left(-\dfrac{3}{4}\right)^{2}$;      $\left(-\dfrac{2}{3}\right)^{4}$;       $\left(-\dfrac{1}{2}\right)^{5}$;       $\left(-\dfrac{3}{2}\right)^{0}$.
+4) $\left(1-\dfrac{1}{2}\right)^{2}$;       $\left(2-\dfrac{5}{4}\right)^{0}$;       $\left(\dfrac{3}{2}-\dfrac{6}{4}\right)^{2}$.
 
 b) Calcola il valore delle seguenti espressioni applicando le proprietà delle potenze
 
@@ -1038,13 +1059,13 @@ d)^*^  $\left[\left(\dfrac{4}{3}\right)^{2}\right]^{3}\text{·}\left(\dfrac{3}{2
 
 a) Semplifica le seguenti espressioni usando la definizione di esponente negativo
 
-1. $12^{-2}$;     $11^{-2}$;     $(-4)^{-1}$;     $(-8)^{-2}$;     $3\cdot 4^{-1} + 2\cdot 4^{-2}$
+1. $12^{-2}$;       $11^{-2}$;       $(-4)^{-1}$;       $(-8)^{-2}$;       $3\cdot 4^{-1} + 2\cdot 4^{-2}$
 
-2. ^*^  $\dfrac{1}{5^{-3}}$;     $\dfrac{1}{3^{-3}}$;     $\dfrac{2^{-4}}{3^{-1}}$;     $\dfrac{7^{-2}}{2^{-3}}$ .
+2. ^*^  $\dfrac{1}{5^{-3}}$;       $\dfrac{1}{3^{-3}}$;       $\dfrac{2^{-4}}{3^{-1}}$;       $\dfrac{7^{-2}}{2^{-3}}$ .
 
 b) Scrivi i numeri seguenti in notazione decimale
 
-1. $0.51\cdot 10^{-3}$;     $0.07\cdot 10^3$;     $2.37\cdot 10^{-4}$;     $0.012\cdot 10^4$.
+1. $0.51\cdot 10^{-3}$;       $0.07\cdot 10^3$;       $2.37\cdot 10^{-4}$;       $0.012\cdot 10^4$.
 
 
 
@@ -1072,9 +1093,9 @@ $\dfrac{3}{4} \cdot 1_h = \dfrac{3}{4} \cdot 60 \;1_{min}$, e calcolando i prodo
 
 Quanto dura, in ore, una fila di $10$ minuti?
 
-Possiamo schematizzare il problema come $? \; 1_h = 10\; 1_{min}$ e cercare il numero da mettere al posto del punto interrogativo. Come prima, partiamo dalla relazione di base che conosciamo tra le ore ed i minuti: $1_h=60\; 1_{min}$; i minuti che ci interessano sono $10$ e non $60$, per cui cerchiamo **le ore equivalenti ad un minuto** dividendo tutto per $60$ in modo da avere sul lato destro $1$ (la misura in ore di una durata lunga un minuto): $\dfrac{1}{60}\;1_h = \dfrac{\cancel{60}^1}{\cancel{60}_1}\;1_{min}$ cioè $\dfrac{1}{60}\;1_h = 1_{min}$, ossia un minuto equivale ad un sessantesimo di ora (che riscritto in decimale è $1_{min} \approx 0.0166\;1_h$).
+Possiamo schematizzare il problema come $? \; 1_h = 10\; 1_{min}$ e cercare il numero da mettere al posto del punto interrogativo. Come prima, partiamo dalla relazione di base che conosciamo tra le ore ed i minuti: $1_h=60\; 1_{min}$; i minuti che ci interessano sono $10$ e non $60$, per cui prima cerchiamo **le ore equivalenti ad un minuto** e poi moltiplicheremo per $10$. Dividiamo quindi tutto per $60$ in modo da avere sul lato destro $1$ (la misura in ore di una durata lunga un minuto): $\dfrac{1}{60}\;1_h = \dfrac{\cancel{60}^1}{\cancel{60}_1}\;1_{min}$ cioè $\dfrac{1}{60}\;1_h = 1_{min}$; in questo modo un minuto equivale ad un sessantesimo di ora (che riscritto in decimale è $1_{min} \approx 0.0166\;1_h$).
 
-A questo punto moltiplichiamo per $10$ sia a sinistra che a destra:
+Moltiplicando per $10$ sia a sinistra che a destra otteniamo:
 
 a) $10 \cdot \dfrac{1}{60}\;1_h = 10 \cdot1_{min}$
 
@@ -1198,7 +1219,7 @@ b)^*^  I pellerossa americani non usavano monete ma barattavano tra di loro gli 
 
 #### UNITA'3 - Le Percentuali: 3.3 b1, b2
 
-#### UNITA'4 - Somma di frazioni: 4.3 a2 
+#### UNITA'4 - Somma di frazioni: 4.3 a1, a2 
 
 #### UNITA'5 - Divisione ed espressioni con le frazioni: 5.1 b2, b3
 
