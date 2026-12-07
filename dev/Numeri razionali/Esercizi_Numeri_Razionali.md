@@ -401,6 +401,32 @@ Ad esempio $\dfrac{5}{2}$ in forma decimale equivale a $2,5$ che in percentuale 
 
 
 
+#### Alcune percentuali famose
+
+Ci sono alcune percentuali di uso comune che per comodità riassumiamo nella tabella seguente:
+
+$$
+\textbf{Percentuali di uso comune} \\
+\begin{array}{|c|c|c|}
+\hline
+\mathbf{\%} & \textbf{Frazione} & \textbf{Decimale} \\
+\hline 
+25\% & \dfrac{1}{5} & 0.25\\
+\hline 
+33\% & \dfrac{1}{3} & \approx 0.33\\
+\hline 
+50\% & \dfrac{1}{2} & 0.5\\
+\hline 
+66\% & \dfrac{2}{3} & \approx 0.66\\
+\hline 
+75\% & \dfrac{3}{4} & 0.75\\
+\hline 
+100\% & 1 & 1\\
+\hline\end{array}
+$$
+
+
+
 ### ESERCIZIO 3.1 - Numeri decimali e frazioni
 
 a) Scrivi le seguenti frazioni in forma decimale (arrotonda alla terza cifra decimale):  $\enspace \dfrac{1}{2};\enspace \dfrac{1}{3};\enspace -\dfrac{1}{1000};\enspace \dfrac{7}{12};\enspace -\dfrac{1}{99};\enspace \dfrac{1}{2};\enspace -\dfrac{16}{33};\enspace \dfrac{24}{13};\enspace -\dfrac{34}{11}.$
@@ -442,21 +468,21 @@ b) Calcola le quantità assolute richieste nei casi seguenti.
 
 c) Considerando che Il grafico in figura riporta il fatturato di una azienda negli anni, rispondi alle domande seguenti.
 
-1. Quale è l'incremento, in percentuale, del fatturato del 2021 sul 2020? Quale quello del 2022 sull'anno precedente? E quello del 2020 sul 2019?
-2. Che percentuale di fatturato, sul totale del quadriennio 2019 - 2022, è stata realizzata nel 2022? e nel 2020?
-3. ^*^  Nel 2023 si prevede un calo del 22% rispetto all'anno precedente. Quale sarà il fatturato del 2023?
+1. Quale è l'incremento, in percentuale, del fatturato del $2021$ sul $2020$? Quale quello del $2022$ sull'anno precedente? E quello del $2020$ sul $2019$?
+2. Che percentuale di fatturato, sul totale del quadriennio $2019 - 2022$, è stata realizzata nel $2022$? e nel $2020$?
+3. ^*^  Nel $2023$ si prevede un calo del $22\%$ rispetto all'anno precedente. Quale sarà il fatturato del $2023$?
 
 ![Grafico1](img\Ist-1.png)
 
-d) Comprando su Amazon si pagano, separatamente dal costo del prodotto, i costi di spedizione. Se per la spedizione di ciascun prodotto si pagano 5 euro e si fanno due acquisti distinti in cui, nel primo caso si pagano complessivamente 450 euro e nel secondo 60 euro, quanto incide il costo di spedizione sull'acquisto di ciascun prodotto? Se fossero acquistati e spediti insieme, sostenendo un costo di spedizione unico, quanto inciderebbe quest'ultimo sulla spesa totale?
+d) Comprando su Amazon si pagano, separatamente dal costo del prodotto, i costi di spedizione. Se per la spedizione di ciascun prodotto si pagano $5$ euro e si fanno due acquisti distinti in cui, nel primo caso si pagano complessivamente $450$ euro e nel secondo $60$ euro, quanto incide il costo di spedizione sull'acquisto di ciascun prodotto? Se fossero acquistati e spediti insieme, sostenendo un costo di spedizione unico, quanto inciderebbe quest'ultimo sulla spesa totale?
 
-e)^*^  Una squadra perde due partite su tre. Quante partite perde in percentuale sul totale? Se gioca 27 partite, quante ne vince?
+e)^*^  Una squadra perde due partite su tre. Quante partite perde in percentuale sul totale? Se gioca $27$ partite, quante ne vince?
 
 f)^*^  Un paziente deve prendere, al giorno, una pillola di un medicinale in questo modo: deve dividerla in tre parti e prenderne una parte la mattina, una a mezzogiorno ed una la sera. Che percentuale di pillola viene assunta ogni volta? A mezzogiorno del quarto giorno quante pillole avrà preso in tutto dall'inizio? 
 
-g) Due persone ereditano 25.000 euro. Una delle due ha diritto al 25% dell’eredità. A quale percentuale ha diritto la seconda persona? Qual è la somma ricevuta da ciascuna?     [R. 75%; € 6 250 euro; € 18 750]
+g) Due persone ereditano $25\;000$ euro. Una delle due ha diritto al $25\%$ dell’eredità. A quale percentuale ha diritto la seconda persona? Qual è la somma ricevuta da ciascuna?     [R. $\text{75\%}$; $\text{\euro\; 6 250 }$; $\text{\euro\; 18 750 }$]
 
-h)^*^  Un supermercato applica uno sconto del 20% sul prezzo di una marca di passata di pomodori. Quanti barattoli di passata devo comperare per averne uno "gratis"? 
+h)^*^  Un supermercato applica uno sconto del $20\%$ sul prezzo di una marca di passata di pomodori. Quanti barattoli di passata devo comperare per averne uno "gratis"? 
 
 
 
@@ -1093,7 +1119,7 @@ $\dfrac{3}{4} \cdot 1_h = \dfrac{3}{4} \cdot 60 \;1_{min}$, e calcolando i prodo
 
 Quanto dura, in ore, una fila di $10$ minuti?
 
-Possiamo schematizzare il problema come $? \; 1_h = 10\; 1_{min}$ e cercare il numero da mettere al posto del punto interrogativo. Come prima, partiamo dalla relazione di base che conosciamo tra le ore ed i minuti: $1_h=60\; 1_{min}$; i minuti che ci interessano sono $10$ e non $60$, per cui prima cerchiamo **le ore equivalenti ad un minuto** e poi moltiplicheremo per $10$. Dividiamo quindi tutto per $60$ in modo da avere sul lato destro $1$ (la misura in ore di una durata lunga un minuto): $\dfrac{1}{60}\;1_h = \dfrac{\cancel{60}^1}{\cancel{60}_1}\;1_{min}$ cioè $\dfrac{1}{60}\;1_h = 1_{min}$; in questo modo un minuto equivale ad un sessantesimo di ora (che riscritto in decimale è $1_{min} \approx 0.0166\;1_h$).
+Possiamo schematizzare il problema come $? \; 1_h = 10\; 1_{min}$ e cercare il numero da mettere al posto del punto interrogativo. Come prima, partiamo dalla relazione di base che conosciamo tra le ore ed i minuti: $1_h=60\; 1_{min}$; i minuti che ci interessano sono $10$ e non $60$, per cui prima cerchiamo **le ore equivalenti ad un minuto** e poi moltiplicheremo per $10$. Dividiamo quindi tutto per $60$ in modo da avere sul lato destro $1$ (la misura in ore di una durata lunga un minuto): $\dfrac{1}{60}\;1_h = \dfrac{\cancel{60}^1}{\cancel{60}_1}\;1_{min}$ cioè $\dfrac{1}{60}\;1_h = 1_{min}$; in questo modo un minuto equivale ad un sessantesimo di ora (che riscritto in decimale è $1_{min} \approx 0.0166\;1_h$).
 
 Moltiplicando per $10$ sia a sinistra che a destra otteniamo:
 

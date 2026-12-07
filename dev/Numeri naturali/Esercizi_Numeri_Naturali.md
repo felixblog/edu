@@ -163,7 +163,7 @@ b) $\underbrace{8 \overset{(b)}- \underline{4}} \overset{(c)}+ 2$
 
 c) $\underline{4} \overset{(c)}+ 2$
 
-d) $\underline{6}$     $\bullet$
+d) $\underline{6}$     $\bullet$
 
 E' quindi possibile fare più operazioni in un solo passaggio senza riutilizzare i risultati di una operazione per altre operazioni (nel medesimo passaggio), **evitando di eseguire operazioni contigue**, come nell'esempio seguente (dove le operazioni fatte nello stesso passaggio sono indicate con a freccia $\downarrow$).
 
@@ -925,7 +925,7 @@ Se leggiamo l'uguaglianza **da sinistra verso destra**, ossia $a \cdot (b + c) \
 $$
 a \cdot b + a \cdot c = a \cdot (b + c)
 $$
-Letta così, la proprietà ci dice che possiamo **scrivere una somma di numeri come prodotto**, dove uno dei fattori è un divisore in comune, in questo caso $a$, tra i due numeri da sommare. Questo modo di scrivere si dice **mettere in evidenza un fattore (divisore) comune**.
+Letta così, la proprietà ci dice che possiamo **scrivere una somma di prodotti come prodotto**, a patto che i due prodotti a sinistra abbiano un fattore in comune. Questo modo di scrivere si dice **mettere in evidenza un fattore (divisore) comune**.
 
 #### ESEMPIO 1
 
@@ -946,6 +946,36 @@ b)  $\longrightarrow 5 \cdot (8 + 5)$;
 c)  $\longrightarrow 5 \cdot 13$.
 
 In questo caso $40 + 25 = 5 \cdot 13$.     $\bullet$
+
+
+
+#### Proprietà distributiva a destra del rapporto rispetto alla somma
+
+Fino ad ora di fronte ad una espressione come $(6 + 8):2$, abbiamo sempre seguito la procedura di calcolo seguente:
+
+a) $(6 + 8):2$;
+
+b) $(14) : 2$;
+
+c) $7$.
+
+Continueremo a fare così, ma dobbiamo dire che questo non è l'unico modo per calcolare il valore dell'espressione perché alternativamente potremmo scrivere:
+
+a) $(6 + 8):2$;
+
+b) $6 : 2 + 8 : 2$;
+
+c) $3 + 8 : 2$;
+
+d) $3 + 4$;
+
+e) $7$
+
+Questa regola vale in generale, si chiama **proprietà distributiva a destra del rapporto rispetto alla somma** e vale per tutti i numeri, per cui se $a$, $b$, e $c$ sono tre numeri naturali qualsiasi, abbiamo sempre che:
+$$
+(a + b) : c = a : c + b : c
+$$
+ATTENZIONE! La proprietà vale solo se è la somma che è divisa per un numero, non se è il numero diviso per la somma! Si dice che la proprietà è distributiva a destra proprio perché la divisione è **a destra** della somma. 
 
 
 
