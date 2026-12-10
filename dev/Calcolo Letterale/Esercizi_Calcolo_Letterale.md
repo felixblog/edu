@@ -712,11 +712,11 @@ a) Risolvi il punto a) dell'esercizio con la sequenza di istruzioni GEOGEBRA rip
 
 ## UNITA' 7^*^: Prodotti di polinomi
 
-Il prodotto di due polinomi è un polinomio che si calcola moltiplicando ogni monomio del primo polinomio per il secondo polinomio e sommando algebricamente questi prodotti.
+Il prodotto di due polinomi è un polinomio formato dalla somma algebrica del prodotto di ogni monomio del primo polinomio per il secondo polinomio. Vediamo alcuni esempi.
 
 #### ESEMPIO 1
 
-Nell'esempio seguente il primo polinomio è formato dai monomi $+a$ e $+b$ per cui moltiplichiamo ognuno per il secondo polinomio e poi sommiamo:
+Nell'esempio seguente il primo polinomio è formato dai monomi $+a$ e $+b$ per cui moltiplichiamo ognuno per il secondo polinomio e poi sommiamo algebricamente:
 
 a) $(a + b)(c - d)$;
 
@@ -727,6 +727,8 @@ c) $a \cdot (c) + a \cdot (-d) + b \cdot (c) +b \cdot (-d)$;
 d) $ac - a + bc -bd$.     $\bullet$
 
 
+
+Il primo passaggio si ottiene scrivendo in sequenza i prodotti monomio-polinomio; da qui in poi si procede come nell'unità precedente.
 
 #### ESEMPIO 2
 
@@ -797,7 +799,7 @@ a) Scrivi le espressioni letterali relative ai seguenti diagrammi ad albero. Ese
 
    
 
-b) Scrivi i diagrammi ad albero relativi alle espressioni seguenti, considerando i monomi come espressioni elementari (non ulteriormente scomponibili).
+b) Scrivi i diagrammi ad albero relativi alle espressioni seguenti, considerando elementari (non ulteriormente scomponibili) i monomi presenti.
 
 1. $6\left(x^{2}-2y\right)$;
 2. $6\left(x^{2}-2y\right)(\dfrac{1}{2}xy)$;
@@ -810,15 +812,17 @@ b) Scrivi i diagrammi ad albero relativi alle espressioni seguenti, considerando
 
 ## UNITA' 8^*^: Scomposizione di polinomi in fattori 
 
-Nelle unità precedenti abbiamo visto come si calcola il prodotto di un monomio per un polinomio (ed il prodotto di due polinomi). Ora vediamo se e come si può fare l'operazione inversa, ossia riconoscere se un polinomio si può anche scrivere come prodotto tra un monomio ed un polinomio. Questa operazione si chiama anche **scomposizione in fattori** o  ***fattorizzazione di un polinomio***, perché, come nel caso dei numeri in cui abbiamo scomposto un numero in fattori, ad esempio $15 = 3 \cdot 5$ oppure $12 = 3 \cdot 2^2$, ha l'obiettivo di scrivere un polinomio come prodotto.
+Nelle unità precedenti abbiamo visto come si calcola il prodotto di un monomio per un polinomio (ed il prodotto di due polinomi). Ora vediamo se e come si può fare l'operazione inversa, ossia riconoscere se un polinomio si può anche scrivere come prodotto tra un monomio ed un polinomio o prodotto di due polinomi. Questa operazione si chiama anche **scomposizione in fattori** o  ***fattorizzazione di un polinomio***, perché, come nel caso dei numeri in cui abbiamo scomposto un numero in fattori, ad esempio $15 = 3 \cdot 5$ oppure $12 = 3 \cdot 2^2$, ha l'obiettivo di scrivere un polinomio come prodotto.
 
 Il caso più semplice si ha quando i monomi che costituiscono il polinomio hanno dei fattori in comune: si estraggono tutti i fattori comuni e se ne fa un monomio che moltiplica il polinomio rimanente; questa operazione si dice **messa in in evidenza di un fattore**. Vediamo un esempio.
 
 #### ESEMPIO 1
 
-I monomi del polinomio $-y^2 +2xy$ hanno tutti il fattore $y$. Mettiamo in evidenza il fattore $y$ e scriviamo $y(-y +2x)$. Il polinomio "rimanente" si ottiene dividendo i monomi per $y$: $\dfrac{-y^2}{y} \longrightarrow -y$ e $\dfrac{+2xy}{y} \longrightarrow +2x$
+I monomi del polinomio $-y^2 +2xy$ hanno tutti il fattore $y$. Mettiamo in evidenza il fattore $y$ e scriviamo $y(-y +2x)$. Il polinomio "rimanente" si ottiene eliminando il fattore (in realtà dividendo i monomi per $y$: $\dfrac{-y^2}{y} \longrightarrow -y$ e $\dfrac{+2xy}{y} \longrightarrow +2x$).    $\bullet$
 
-Un altro caso è $\dfrac{3}{4}a^2x^2 - 12ax^2 + 6a^3x$ tutti i monomi hanno $3ax$ come fattore. Se lo mettiamo in evidenza abbiamo:$\dfrac{\dfrac{3}{4}a^2x^2}{3ax} \longrightarrow \dfrac{1}{4}ax$
+#### ESEMPIO 2
+
+Un altro caso di presenza di un fattore comune è $\dfrac{3}{4}a^2x^2 - 12ax^2 + 6a^3x$ , dove il fattore è $3ax$. Se lo mettiamo in evidenza abbiamo:$\dfrac{\dfrac{3}{4}a^2x^2}{3ax} \longrightarrow \dfrac{1}{4}ax$
 
 $\dfrac{-12ax^2}{3ax} \longrightarrow -4x$
 
@@ -828,7 +832,7 @@ Quindi alla fine la scomposizione in fattori di $\dfrac{3}{4}a^2x^2 - 12ax^2 + 6
 
 Il comando per effettuare l'operazione con GEOGEBRA è Fattorizza, per cui l'esempio precedente diventa il seguente:
 
-$Fattorizza(\dfrac{3}{4}a^2x^2 - 12ax^2 + 6a^3x)$ $\longrightarrow$ $\dfrac{3}{4}ax(8a^2+ax -16x)$.    $ \bullet$
+$Fattorizza(\dfrac{3}{4}a^2x^2 - 12ax^2 + 6a^3x)$ $\longrightarrow$ $\dfrac{3}{4}ax(8a^2+ax -16x)$.    $\bullet$
 
 
 
@@ -923,11 +927,11 @@ b) Scrivi le espressioni letterali ottenute sostituendo alle lettere indicate tr
 
 ## UNITA' 10^*^: Frazioni algebriche
 
-La scomposizione in fattori di polinomi è utile nella semplificazione delle frazioni algebriche. Una **frazione algebrica** è un rapporto tra un polinomio ed un monomio o tra due polinomi. Ad esempio le seguenti sono tutte frazioni algebriche
+La scomposizione in fattori di polinomi è utile nella semplificazione delle frazioni algebriche. Una **frazione algebrica** è un rapporto tra un polinomio ed un monomio o tra due polinomi. Le seguenti sono tutte frazioni algebriche
 
 $\dfrac{x - 1}{x +1}$;      $\dfrac{x - 1}{y - 1}$;      $\dfrac{ax - 1}{ax}$;       $\dfrac{2ax^2}{x - 1}$. 
 
- A volte è possibile, come per le frazioni, scrivere il rapporto in una forma più semplice (forma in cui i polinomi hanno un grado più basso); questo accade se i polinomi al numeratore ed al denominatore possono essere scomposti in fattori se ci sono dei fattori in comune che quindi si possono semplificare, come nell'esempio seguente.
+A volte è possibile, come per le frazioni, scrivere il rapporto in una forma più semplice (forma in cui i polinomi hanno un grado più basso); questo accade se i polinomi al numeratore ed al denominatore possono essere scomposti in fattori se ci sono dei fattori in comune che quindi si possono semplificare, come nell'esempio seguente.
 
 #### ESEMPIO 1
 
@@ -951,15 +955,13 @@ c) $\dfrac{2}{5}$.    $\bullet$
 
 
 
-#### **ATTENZIONE!!**
+#### **ATTENZIONE!!**!
 
 E' possibile semplificare un monomio (o un polinomio) presente sia a numeratore che a denominatore della frazione SOLO se il monomio (o polinomio) è il fattore di un prodotto, sia a numeratore che a denominatore; se a numeratore o denominatore della frazione non c'è un prodotto, non è possibile effettuare nessuna semplificazione. 
 
-Come per le frazioni numeriche, non si può semplificare $\dfrac{5+7}{4}$ a meno di scrivere $12$ al posto di $5+7$  e scomporlo $12$ in fattori per cui $\dfrac{12}{4} = \dfrac{4 \cdot 3}{4} \longrightarrow \dfrac{\cancel{4} \cdot 3}{\cancel{4}} = 3$
-
 #### ESEMPIO 3
 
-Nella frazione $\dfrac{2x(2x-1)}{2x +1}$, non è possibile semplificare $2x$ sopra e sotto perché sotto non c'è un prodotto ma una somma algebrica di monomi!      $\bullet$
+Come per le frazioni numeriche, non si può semplificare il $4$ nella frazione $\dfrac{4+7}{4}$ e scrivere $\dfrac{\cancel{4} + 7}{\cancel{4}} = 7$, nella frazione $\dfrac{2x(2x-1)}{2x +1}$, non è possibile semplificare $2x$ sopra e sotto perché sotto non c'è un prodotto ma una somma algebrica di monomi, per cui la frazione algebrica resta inalterata.      $\bullet$
 
  
 

@@ -403,7 +403,7 @@ Ad esempio $\dfrac{5}{2}$ in forma decimale equivale a $2,5$ che in percentuale 
 
 #### Alcune percentuali famose
 
-Ci sono alcune percentuali di uso comune che per comodità riassumiamo nella tabella seguente:
+La tabella seguente riassume alcune percentuali di uso comune ed il loro corrispondente in frazione:
 
 $$
 \textbf{Percentuali di uso comune} \\
@@ -411,15 +411,21 @@ $$
 \hline
 \mathbf{\%} & \textbf{Frazione} & \textbf{Decimale} \\
 \hline 
-25\% & \dfrac{1}{5} & 0.25\\
+20\% & \dfrac{1}{5} & 0.20\\
+\hline 
+25\% & \dfrac{1}{4} & 0.25\\
 \hline 
 33\% & \dfrac{1}{3} & \approx 0.33\\
+\hline 
+40\% & \dfrac{2}{5} & 0.40\\
 \hline 
 50\% & \dfrac{1}{2} & 0.5\\
 \hline 
 66\% & \dfrac{2}{3} & \approx 0.66\\
 \hline 
 75\% & \dfrac{3}{4} & 0.75\\
+\hline 
+80\% & \dfrac{4}{5} & 0.80\\
 \hline 
 100\% & 1 & 1\\
 \hline\end{array}
