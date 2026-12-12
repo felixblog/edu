@@ -342,11 +342,31 @@ b) $-3x + 2x^2$.   I monomi non sono simili, non si sommano e la somma **non è 
 
 
 
+#### ESEMPIO 4
+
+Per sommare $-\dfrac{3}{2}x^2$ e $\dfrac{2}{5}x^2$ troviamo due monomi equivalenti con lo stesso denominatore delle parti numeriche e poi sommiamo.
+
+a) $-\dfrac{3}{2}x^2 + \dfrac{2}{5}x^2$;     Il mcm dei due denominatori è $10$;
+
+a) $-\dfrac{15}{10}x^2 + \dfrac{4}{10}x^2$;     Adesso possiamo sommare.
+
+c) $-\dfrac{11}{10}x^2$
+
+
+
 #### Somme (algebriche) di più monomi
 
-In una espressione letterale possono comparire dei monomi simili non vicini tra di loro, eventualmente insieme a dei numeri come ad esempio $2x^2 + x +5 -x^2 +7$. Poiché cambiando l'ordine degli addendi in una somma il risultato non cambia, i monomi di una somma si possono scambiare di posto, e la prima cosa da fare è ordinare i monomi per grado ed in ordine alfabetico:  $2x^2 -x^2 + x +5 +7$. Si vede così che i primi due monomi sono simili e si possono sommare tra di loro (ma non con gli altri!!!) e gli ultimi due numeri si possono sommare tra di loro, per cui, eseguendo le somme possibili, la somma di monomi diventa diventa $x^2 +x + 12$ dove non ci sono più operazioni da fare.
+In una espressione letterale possono comparire dei monomi simili non vicini tra di loro, eventualmente insieme a dei numeri come ad esempio $2x^2 + x +5x -x^2 +7$. Poiché cambiando l'ordine degli addendi in una somma il risultato non cambia, i monomi di una somma si possono scambiare di posto, e la prima cosa da fare è ordinare i monomi per grado ed in ordine alfabetico:  $2x^2 -x^2 + x +5x +7$. Si vede così che i primi due monomi sono simili, e si possono sommare tra di loro (ma non con gli altri!!!), così come i secondi due. Organizzando il calcolo abbiamo:
 
-#### ESEMPIO 2
+a) $2x^2 -x^2 + x +5x +7$;
+
+b) $x^2 + x +7$;
+
+Qui non ci sono più operazioni da fare. 
+
+
+
+#### ESEMPIO 5
 
 a) $a \overset{\overset{+/-}\downarrow}\; +b \overset{\overset{+/-}\downarrow}\; -2a \overset{\overset{+/-}\downarrow}\; + 3b$   Sono presenti tre somme algebriche, nessuna delle quali può essere eseguita perché gli addendi non sono simili. Riordinando i monomi abbiamo la somma seguente.
 
@@ -364,7 +384,7 @@ Come si vede l'espressione, originariamente costituita da quattro monomi e tre s
 
 Il prodotto di più monomi è sempre un monomio. Poiché cambiando l'ordine dei fattori il prodotto non cambia, l'unica operazione da fare per eseguire il prodotto di due monomi è moltiplicare le parti numeriche e riordinare la parte letterale per mettere il risultato del prodotto in forma canonica.
 
-#### ESEMPIO 3
+#### ESEMPIO 6
 
 Il prodotto di due o più monomi è **sempre** un monomio.
 
@@ -380,7 +400,7 @@ Anche in questo caso l'esecuzione del prodotto è una semplificazione perché l'
 
 I concetti di monomio e di prodotto di monomi si confondono perché un monomio è un prodotto di lettere e numeri e può sempre essere visto come il prodotto delle lettere e dei numeri che lo compongono, considerate esse stesse dei monomi: $\dfrac{1}{2}ab^2$ è un monomio ma è anche il prodotto dei monomi $\dfrac{1}{2}$, $a$, $b$ e $b$.
 
-#### ESEMPIO 4
+#### ESEMPIO 7
 
 a) $5ax^2 \cdot 2ax^2 \cdot (-10ax^2)$
 
@@ -406,7 +426,7 @@ $$
 $$
 Per capire quante operazioni sono presenti, la prima cosa è contare **quanti monomi (in forma normale) ci sono in una espressione**: come negli altri casi, le operazioni saranno una in meno dei monomi.
 
-#### ESEMPIO 5
+#### ESEMPIO 8
 
 Quante operazioni tra monomi sono presenti nell'espressione $-\dfrac{3}{4}abx^2(2 + a) - (x + a)x^2$?
 
@@ -743,6 +763,24 @@ d) $1 + x - x -x^2$;
 e) $1 - x^2$.    $\bullet$
 
 Provare ad eseguire i prodotti negli esempi con il comando GEOGEBRA $Sviluppa((a + b)(c-d))$.
+
+
+
+Nel caso di prodotto tra tre polinomi, ad esempio a) $(1 - x)(1+y)(1-y)$, si procede con la prima moltiplicazione tenendo presente che il primo prodotto deve essere racchiuso tra parentesi
+
+#### ESEMPIO 3
+
+a) $(1 - x)(1+y)(1-y)$;    racchiudiamo il primo prodotto tra parentesi:
+
+b) $((1 - x)(1+y))(1-y)$;    eseguiamo i primo prodotto:
+
+c) $(1(1 +y) -x(1+y))(1-y)$;
+
+d) $(1 +y -x -xy))(1-y)$;
+
+e) $1(1-y) +y(1-y) -x(1-y) -xy(1-y)$;
+
+e così via ...
 
 
 

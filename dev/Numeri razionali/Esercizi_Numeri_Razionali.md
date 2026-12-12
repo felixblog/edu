@@ -102,7 +102,7 @@ Usare la frazione come divisione significa che in tutti i casi in cui la divisio
 
 #### ESEMPIO 7
 
-Scrivere la divisione (o rapporto) $3 : 4$ in notazione lineare, senza trasformarla in decimale, è come scrivere il numero razionale $\dfrac{3}{4}.$ Anche scrivere il rapporto $(5 - 2) : (8 - 4)$ è come scrivere $\dfrac{5-2}{8-4}$, che di per se non è un numero razionale finché non  eseguiamo le operazioni ed otteniamo $\dfrac{5-2}{8-4} \longrightarrow \dfrac{3}{4}$. Come si vede, la linea di frazione orizzontale, oltre a rappresentare la divisione, ha una funzione analoga alle le parentesi nella notazione lineare, cioè quella di raggruppare ii termini dell'espressione da dividere e quelli per cui viene divisa. Ulteriori esempi sono i seguenti.
+Scrivere la divisione (o rapporto) $3 : 4$ in notazione lineare, senza trasformarla in decimale, è come scrivere il numero razionale $\dfrac{3}{4}.$ Anche scrivere il rapporto $(5 - 2) : (8 - 4)$ è come scrivere $\dfrac{5-2}{8-4}$, che di per se non è un numero razionale finché non  eseguiamo le operazioni ed otteniamo $\dfrac{5-2}{8-4} \longrightarrow \dfrac{3}{4}$. Come si vede, la linea di frazione orizzontale, oltre a rappresentare la divisione, ha una funzione analoga alle le parentesi nella notazione lineare, cioè quella di raggruppare i termini dell'espressione da dividere e quelli per cui viene divisa. Ulteriori esempi sono i seguenti.
 
 L'espressione $\dfrac{2}{3} \cdot \dfrac{1+ 2 \cdot 3}{5}$ in notazione lineare si esprime come $2:3 \cdot (1 + 2 \cdot 3):5$.
 
@@ -144,7 +144,7 @@ Come si vede dall'esempio, se il segno davanti alla frazione dovesse essere port
 
 a) Rispondi alle seguenti domande scrivendo le frazioni richieste.
 
-1. Che frazione di figura rappresentano i quadrati rossi, quelli blu e quelli non colorati? Se ogni quadrato è una mattonella e tutte le mattonelle pesano 18 Kg, quanto pesano le mattonelle bianche? 
+1. Che frazione di figura rappresentano i quadrati rossi, quelli blu e quelli non colorati? Se ogni quadrato è una mattonella e tutte le mattonelle pesano $18\; Kg$, quanto pesano le mattonelle bianche? 
 
 ![Frazioni-di-quadrato](img/Frazioni-di-quadrato.png)
 
@@ -1038,7 +1038,21 @@ b) SECONDA MODALITA': Costruisci una tabella con le istruzioni riportate di segu
 
 ## UNITA' 7: Potenze con le frazioni
 
-Le potenze con le frazioni si possono calcolare in due modi diversi con gli stessi risultati. La prima è applicando la definizione:  $\left(\dfrac{3}{4}\right)^{2} \longrightarrow \dfrac{3}{4} \cdot \dfrac{3}{4} \longrightarrow \dfrac{9}{16}$. La seconda è applicando una trasformazione con la proprietà della "potenza di un rapporto" che è il rapporto di due potenze: $\left(\dfrac{3}{4}\right)^{2} \longrightarrow \dfrac{3^2}{4^2} \longrightarrow \dfrac{9}{16}$.
+Le potenze con le frazioni si possono calcolare in due modi diversi con gli stessi risultati. La prima è applicando la definizione: 
+
+a) $\left(\dfrac{3}{4}\right)^{2}$;
+
+b) $\dfrac{3}{4} \cdot \dfrac{3}{4}$;
+
+c) $\dfrac{9}{16}$.
+
+La seconda è applicando una trasformazione con la proprietà della "potenza di un rapporto" che è il rapporto di due potenze:
+
+a) $\left(\dfrac{3}{4}\right)^{2}$;
+
+b) $\dfrac{3^2}{4^2}$;
+
+c) $\dfrac{9}{16}$.
 
  
 

@@ -101,11 +101,11 @@ a)^*^  Controlla la verità delle seguenti relazioni:
 
 ## UNITA' 3: Somme e differenze tra numeri interi
 
-Nel "mondo" dei numeri interi, i simboli "$+$" e "$-$" che troviamo nelle espressioni non indicano operazioni ma segni dei numeri. La somma e la sottrazione si realizzano con un'unica operazione: la "**somma algebrica**" che non si scrive ma è sempre presente, tra due numeri in sequenza, dopo l'ultima cifra di un numero ed il segno del numero successivo. Vediamo un esempio.
+Nel "mondo" dei numeri interi, i simboli "$+$" e "$-$" che troviamo nelle espressioni **NON** indicano operazioni ma segni dei numeri. La somma e la sottrazione si realizzano con un'unica operazione: la "**somma algebrica**" che non si scrive ma è sempre presente, tra due o più numeri in sequenza, dopo l'ultima cifra di un numero ed il segno del numero successivo. Vediamo un esempio.
 
 #### ESEMPIO 1
 
-L'espressione $3-2$ nel "mondo" dei numeri naturali contiene due numeri, $3$ e $2$ ed una operazione, la sottrazione. Nel mondo dei numeri interi contiene due numeri, $3$ e $-2$ scritti uno dopo l'altro; ci si può allora chiedere: se l'espressione contiene solo due numeri, quale è l'operazione tra di loro?
+L'espressione $3-2$ nel "mondo" dei numeri naturali contiene due numeri, $3$ e $2$ ed una operazione, la sottrazione. Nel mondo dei numeri interi contiene due numeri, $+3$ e $-2$ scritti uno dopo l'altro; ci si può allora chiedere: se l'espressione contiene solo due numeri, quale è l'operazione tra di loro?
 
 L'operazione presente è chiamata somma algebrica ed è collocata a destra del $3$ ed a sinistra del "$-$", nella posizione indicata dalla freccia:  $3\overset{\downarrow}{\phantom{,}} -2$; la somma algebrica c'è anche se non è scritta (non si vede!), come negli esempi seguenti:
 
@@ -117,7 +117,7 @@ L'operazione presente è chiamata somma algebrica ed è collocata a destra del $
 
 #### Scrittura delle somme algebriche
 
-Per scrivere una somma algebrica tra due o più numeri dobbiamo scrivere i numeri in sequenza, ciascuno con il proprio segno: se un numero non ha il segno vuol dire che è positivo e dobbiamo mettere il segno $+$.
+Per scrivere una somma algebrica tra due o più numeri **basta scrivere i numeri in sequenza, ciascuno con il proprio segno**: se un numero non ha il segno vuol dire che è positivo e dobbiamo mettere il segno $+$.
 
 La somma algebrica tra i numeri $-2$, $+5$, $-1$ è $-2 +5 +1$ e la somma algebrica tra i numeri $+2$, $5$, $1$ è $+2 + 5 + 1$.
 
