@@ -344,7 +344,7 @@ b) $-3x + 2x^2$.   I monomi non sono simili, non si sommano e la somma **non è 
 
 #### ESEMPIO 4
 
-Per sommare $-\dfrac{3}{2}x^2$ e $\dfrac{2}{5}x^2$ troviamo due monomi equivalenti con lo stesso denominatore delle parti numeriche e poi sommiamo.
+Per sommare $-\dfrac{3}{2}x^2$ e $\dfrac{2}{5}x^2$ troviamo due monomi equivalenti con lo stesso denominatore delle parti numeriche e poi sommiamo.
 
 a) $-\dfrac{3}{2}x^2 + \dfrac{2}{5}x^2$;     Il mcm dei due denominatori è $10$;
 
@@ -481,8 +481,8 @@ c) Tra i seguenti 4 monomi quali sono uguali? quali sono simili?
 
 a) Individua **quanti e quali** monomi in forma normale ed operazioni tra di loro contiene ciascuna delle espressioni letterali seguenti e, se possibile, scrivi i monomi in forma normale e semplifica.
 
-1. $a^{2}x\,\cdotp\left(\dfrac{1}{2}x\right)+\left(\dfrac{1}{2}ax\right)\,\cdotp\left(\dfrac{3}{2}a\right)-\dfrac{2}{3}a^{2}x^{2}$; 
-2. $\left(-2x\right)\left(-\dfrac{1}{2}y\right)+\left(-2y\right)x+xy+y\left(-x\right)+2xy+y\left(-x\right)$;
+1. $a^{2}x \cdotp \dfrac{1}{2}x +\dfrac{1}{2}ax\,\cdotp\dfrac{3}{2}a-\dfrac{2}{3}a^{2}x^{2}$; 
+2. $-2x \left(-\dfrac{1}{2}y\right)+\left(-2y\right)x+xy+y\left(-x\right)+2xy+y\left(-x\right)$;
 3. $x^{2}+7x^{2}-2\left(-x^{2}\right)+2\left(-4\right)x^{2}+2x^{2}-2x^{2}+x^{2}-x\left(2x\right)+4x^{2}-2\left(2x^{2}\right)$.
 
 b) Individua **quanti e quali** monomi in forma normale ed operazioni contiene ciascuna delle espressioni letterali seguenti e, se possibile, scrivi i monomi in forma normale e semplifica.
@@ -494,7 +494,7 @@ b) Individua **quanti e quali** monomi in forma normale ed operazioni contiene c
 
 #### Laboratorio GEOGEBRA
 
-a) Risolvi il punto a.1) dell'esercizio con l'istruzione GEOGEBRA:  $a^{2}  \cdot x\,\cdot\left(\dfrac{1}{2}x\right)+\left(\dfrac{1}{2}a \cdot x\right)\,\cdotp\left(\dfrac{3}{2}a\right)-\dfrac{2}{3}a^{2} \cdot x^{2}$  &#9166; 
+a) Risolvi il punto a.1) dell'esercizio con l'istruzione GEOGEBRA:  $a^{2}  \cdot x \cdot \dfrac{1}{2}x + \dfrac{1}{2}a \cdot x \cdotp \dfrac{3}{2}a -\dfrac{2}{3}a^{2} \cdot x^{2}$  &#9166; 
 
 
 
