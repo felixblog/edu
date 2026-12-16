@@ -229,9 +229,10 @@ b) Individua i numeri, le operazioni di ciascuna delle espressioni seguenti ed i
 4. $10 - 2 · 3 + 4 · 5;$
 5. $15 + 20 : 4 − 2;$
 6. $15 + 20 : (4 − 2)$;    $(15 − 10) · 3 + 2;$
-7. $8·(12 : 6 − 2) + 1$;    $6 − (15 : (2 + 3))$;
-8. ^*^  $((2·4 + 7) + (2 + 8 : 2)·5) − (6 + 2)·5;$        $[R. 5];$
-9. ^*^  $4 + 3·(15 : (3 + 1·2) − 1);$            $[R. 10];$
+7. $8·(12 : 6 − 2) + 1$;
+8. $6 − (15 : (2 + 3))$;
+9. ^*^  $((2·4 + 7) + (2 + 8 : 2)·5) − (6 + 2)·5;$        $[R. 5];$
+10. ^*^  $4 + 3·(15 : (3 + 1·2) − 1);$            $[R. 10];$
 
 #### Laboratorio GEOGEBRA
 
@@ -564,7 +565,9 @@ GEOGEBRA scrive le divisioni in forma di frazioni per cui bisogna fare attenzion
 a) Calcola le seguenti potenze ed espressioni.
 
 1. $3^2$;    $5^3$;    $10^4$;    $1^5$
-2. $55 \cdot 2^3 - 4$;    $5 + 10^3 : 4 - 25$;    $(5 + 10)^3 : 5 - 5^2$.
+2. $55 \cdot 2^3 - 4$;
+3. $5 + 10^3 : 4 - 25$;
+4. $(5 + 10)^3 : 5 - 5^2$.
 
 b) Un numero è in notazione scientifica quando è scritto come prodotto di un numero compreso tra 1 (incluso) e 10 e una potenza di 10. Ad esempio 900 si scrive $9\cdot 10^2$. 
 
@@ -848,8 +851,12 @@ a) Scomponi in potenze di fattori primi i numeri $25$, $40$, $33$, $6$;
 b) Le seguenti scomposizioni non sono in fattori primi. Modificale in modo che ogni fattore sia primo e scrivi la
 scomposizione in potenze di numeri primi.
 
-1. $2 \cdot 6 \cdot 8;$     $3 \cdot 6 \cdot 9;$     $3 \cdot 33 \cdot 21;$    $26 \cdot 22 \cdot 34;$
-2. $15^3 \cdot 3^2;$    $13^2 \cdot 26$.
+1. $2 \cdot 6 \cdot 8$;
+2. $3 \cdot 6 \cdot 9$;
+3. $3 \cdot 33 \cdot 21$;
+4. $26 \cdot 22 \cdot 34$;
+5. $15^3 \cdot 3^2$;
+6. $13^2 \cdot 26$.
 
 #### Laboratorio GEOGEBRA
 a) Risolvi il punto a) dell'esercizio con le istruzioni GEOGEBRA seguenti (calcolatrice CAS):
@@ -1009,13 +1016,13 @@ a) Trova i numeri che sostituiti ai punti interrogativo ed esclamativo rendono v
 
 ## ESERCIZI DA RICORDARE
 
-#### UNITA'1 - Numeri naturali, operazioni ed espressioni: 1.1 a3, a5, b5, b7
+#### UNITA'1 - Numeri naturali, operazioni ed espressioni: 1.1 a4, a5, b5, b8
 
 #### UNITA'2 - Dalle parole ai numeri: 2.1 b, d
 
 #### UNITA'4 - Numeri, lettere e sostituzioni: 4.1 c, e
 
-#### UNITA'5 - Potenze ed altre notazioni non lineari: 5.1 a2, 5.3 a2, a3
+#### UNITA'5 - Potenze ed altre notazioni non lineari: 5.1 a3, a4, 5.3 a2, a3
 
 #### UNITA'6 - Insiemi e loro rappresentazioni: 6.1 b5
 
@@ -1023,7 +1030,7 @@ a) Trova i numeri che sostituiti ai punti interrogativo ed esclamativo rendono v
 
 #### UNITA'8 - Divisori, multipli, MCM e MCD: 8.1 e2
 
-#### UNITA'9 - MCM e MCD mediante scomposizione: 9.1 b2
+#### UNITA'9 - MCM e MCD mediante scomposizione: 9.1 b3, b4
 
 
 

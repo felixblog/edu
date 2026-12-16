@@ -24,7 +24,7 @@ a) $y + 2x = 5, \, \{x=2, y=1\}$
 
 b) $(1) + 2(2)=5$
 
-c) $1 + 4 = 5$ è vera.     $\bullet$
+c) $1 + 4 = 5 \longrightarrow Vero$     $\bullet$
 
 
 
@@ -32,7 +32,7 @@ Parlando di equazioni con due incognite, i problemi che ci si pongono, come nel 
 
 1. ***Verifica di Soluzioni***: Data una coppia di numeri, controllare se la coppia è una soluzione dell'equazione;
 2. ***Ricerca di soluzioni***: Data una equazione, trovare qualche soluzione dell'equazione (almeno due);
-3. **Scrittura di Equazioni**: Dato un problema, scrivere una o più equazioni le cui soluzioni risolvono il problema.
+3. ***Scrittura di Equazioni***: Dato un problema, scrivere una o più equazioni le cui soluzioni risolvono il problema.
 
 Per rispondere alla prima domanda basta sostituire alle incognite ordinatamente i numeri della coppia e controllare che l'uguaglianza risulti vera.
 
@@ -64,7 +64,7 @@ $$
 (3, 3) & 3 + 3 = 5 \longrightarrow Falso \\
 \hline\end{array}
 $$
-Come si può notare a differenza delle equazioni con una sola incognita, dove c'è di norma una sola soluzione, le soluzioni alle equazioni con due incognite sono più di una, di norma sono ***infinite***.     $\bullet$
+Come si può notare a differenza delle equazioni con una sola incognita, dove c'è di norma una sola soluzione, le soluzioni delle equazioni con due incognite sono più di una, di norma sono ***infinite***.     $\bullet$
 
 
 
@@ -134,13 +134,13 @@ $$
 
 #### ESEMPIO 1
 
-Se risolviamo l'equazione $x + y = 5$ rispetto all'incognita $y$, otteniamo, applicando la regola del trasporto $y = 5 - x$, che è in forma esplicita rispetto alla $y$. La nuova equazione ha ovviamente per soluzioni le stesse coppie di numeri dell'equazione originaria. Questo procedimento viene detto di **esplicitazione** rispetto all'incognita $y$.    $\bullet$
+Se risolviamo l'equazione letterale  $x + y = 5$ rispetto all'incognita $y$, otteniamo, applicando la regola del trasporto, $y = 5 - x$, che è in forma esplicita rispetto alla $y$. La nuova equazione ha ovviamente per soluzioni le stesse coppie di numeri dell'equazione originaria. Questo procedimento viene detto di **esplicitazione** rispetto all'incognita $y$.    $\bullet$
 
 #### ESEMPIO 2
 
 Equazione originale: $0 = 2y + x$,  forma esplicita rispetto alla $y$:  $y = -\dfrac{1}{2}x$.      $\bullet$
 
-La trasformazione dell'equazione in forma esplicita viene fatta risolvendo l'equazione rispetto all'incognita da esplicitare **come se questa fosse l'unica incognita**.
+La trasformazione dell'equazione in forma esplicita viene fatta risolvendo l'equazione (letterale) rispetto all'incognita da esplicitare **come se questa fosse l'unica incognita**.
 
 
 
@@ -172,7 +172,7 @@ a) Risolvi il punto a) dell'esercizio con la sequenza di comandi GEOGEBRA:
 
 ## UNITA' 3: Sistema di equazioni e metodo risolutivo
 
-Un ***sistema*** di equazioni è un gruppo (due) di equazioni (in due incognite) **di cui si cercano le soluzioni comuni**, ossia le coppie di numeri che siano soluzioni simultaneamente di tutte le equazioni. Mentre una equazione ha solitamente infinite soluzioni, due equazioni hanno solitamente (ossia tranne casi particolari) una sola soluzione. Per trovarla si utilizza un metodo detto di ***sostituzione*** che si articola in 4 passi. Per illustrare il metodo risolveremo il sistema seguente:
+Un ***sistema*** di (due) equazioni in (due) incognite è un gruppo di due equazioni **di cui si cercano le soluzioni comuni**, ossia le coppie di numeri che siano soluzioni simultaneamente di tutte le equazioni. Mentre una equazione con due incognite ha solitamente infinite soluzioni, due equazioni hanno solitamente una sola soluzione (tranne casi particolari) . Per trovarla si utilizza un metodo detto di ***sostituzione*** che si articola in 4 passi. Per illustrare il metodo risolveremo il sistema seguente:
 
 $$
 \left\{  
@@ -346,7 +346,7 @@ a) Risolvi il punto d) dell'esercizio con la sequenza di comandi GEOGEBRA riport
 
 Abbiamo visto in precedenza come le formule ci propongano delle espressioni per calcolare certe quantità conoscendone altre, ad esempio l'area di un rettangolo se conosciamo i lati o lo sconto su un prodotto conoscendo il prezzo di listino e la percentuale di sconto applicata.
 
-In alcuni casi, come ad esempio quello dello sconto, abbiamo visto che le quantità importanti (sconto, prezzo di listino, prezzo scontato etc.) fanno parte di due formule distinte ma correlate, la prima che calcola lo sconto e la seconda il prezzo scontato:
+In alcuni casi, come ad esempio quello dello sconto, abbiamo visto che le quantità importanti (sconto, prezzo di listino, prezzo scontato etc.) fanno parte di due formule distinte ma correlate, la prima che calcola lo sconto $P$ e la seconda il prezzo scontato $P_s$:
 $$
 \begin{flalign*}
 \text{a)} && S\; &= s \cdot P_l & \\
@@ -354,9 +354,9 @@ $$
 \text{b)} && P_s &= P_l - S & 
 \end{flalign*}
 $$
-Qualunque sia il caso specifico che stiamo esaminando, lo sconto, indicato con la lettera $S$, è lo stesso in entrambe le formule, così come il prezzo di listino $P_l$ ed il prezzo scontato, per cui possiamo dire che le due formule valgono "simultaneamente", cioè entrambe.
+Qualunque sia il caso specifico che stiamo esaminando, lo sconto $S$ è lo stesso in entrambe le formule, così come il prezzo di listino $P_l$ ed il prezzo scontato, per cui possiamo dire che le due formule valgono "simultaneamente", cioè entrambe.
 
-In questa situazione è come se le due formule facessero parte di un sistema; è quindi possibile "risolvere" il sistema nelle incognite $S$ e $P_s$ supponendo che $s$ e $P_l$ siano dei numeri. 
+In questa situazione è come se le due formule facessero parte di un sistema; è quindi possibile "risolvere" il sistema nelle incognite $S$ e $P_s$ supponendo che $s$ e $P_l$ siano dei numeri, ossia considerando il sistema come letterale.
 
 Poiché $S$ è già esplicitata nella formula a), basta eliminare la $S$ nella b) sostituendola con la a) e produrre una nuova formula, la c), applicando il passo di sostituzione:
 $$
@@ -377,7 +377,7 @@ In questo modo le due formule a) e b) sono state "composte" insieme per <u>elimi
 
 Una maglietta è in saldo al $40 \%$. Se costava $\text{35}$ euro, quanto costa scontata?
 
-Questo problema lo abbiamo già risolto, ma applicando la nuova formula trovata possiamo scrivere:
+Questo problema lo abbiamo già risolto, ma applicando la nuova formula trovata e sapendo she $s = 40\%$ e $P_l = 35$, possiamo scrivere:
 
 a) $P_s=P_l(1 - s), \{s=40\%, P_l=35\}$;
 
@@ -394,14 +394,22 @@ d) $P_s=21$.     $\bullet$
 
 Se indichiamo con $C$ il prezzo, IVA esclusa, di un prodotto e con $a$ l'aliquota IVA da applicare, l'importo dell'IVA $I$ sarà dato da $a \cdot C$ e la formula è $I = a \cdot C$.
 
-Il prezzo finale $P$ del prodotto al consumatore, IVA inclusa, sarà allora $P = C + I$.
+Il prezzo finale $P$ del prodotto al consumatore, IVA inclusa, sarà allora $P = C + I$. Abbiamo allora le due equazioni:
+$$
+\begin{flalign*}
+\text{a)} && I\; &= a \cdot C & \\
+\\
+\text{b)} && P &= C + I & 
+\end{flalign*}
+$$
+
 
 Componendo le due formule, ossia eliminando la $I$ nella seconda utilizzando la prima, abbiamo $P = C + I, \{I = aC\}$ ossia $P = C + a \cdot C$ che, mettendo in evidenza $C$, possiamo scrivere:
 $$
 P = C(1 + a)
 $$
 
-Qual è il prezzo, iva esclusa, di un articolo che ha un prezzo di listino di $170$ euro e sul quale si applica una aliquota IVA del $22 \%$?
+Per applicare la formula, troviamo il prezzo, iva esclusa, di un articolo che ha un prezzo di listino di $170$ euro e sul quale si applica una aliquota IVA del $22 \%$?
 
 Sostituendo $P = 170$ ed $a = 0.22$ nella formula e risolvendo l'equazione che ha incognita $C$ si ha:
 

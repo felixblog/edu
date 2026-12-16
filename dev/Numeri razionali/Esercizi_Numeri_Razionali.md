@@ -357,9 +357,8 @@ a) Trasforma le seguenti frazioni in forma decimale scrivendo il risultato con t
 
 b) Trasforma i seguenti numeri decimali in frazioni.
 
-$0.5$;    $0.005$;    $4$;    $1000.1$;    $10.5$;     $9.69$. 
-
-
+1. $0.5$;    $0.005$;    $4$;
+2. $1000.1$;    $10.5$;     $9.69$. 
 
 
 
@@ -445,13 +444,23 @@ $\enspace 0.5;\enspace 0.005;\enspace 4.458;\enspace 1000.1;\enspace 10.5;\enspa
 
 ### ESERCIZIO 3.2 - Le percentuali
 
-a) Trasforma in percentuale ed in frazione i numeri seguenti: $2$;   $0,02$;   $-1,465$;   $5$;   $0$.
+a) Trasforma in percentuale ed in frazione i numeri seguenti.
 
-b) Trasforma in numeri decimali ed in frazioni le percentuali seguenti: $2\%$;   $0,02\%$;   $-30\%$;   $350\%$;   $1000\%$;   $0,0002\%$.
+1. $2$;   $0,02$;
+2. $-1,465$;   $5$;
+3. $0$.
+
+b) Trasforma in numeri decimali ed in frazioni le percentuali seguenti.
+
+1. $2\%$;   $0,02\%$;   $-30\%$;
+2. $350\%$;   $1000\%$;   $0,0002\%$.
 
 c) Scrivi le seguenti frazioni in percentuali (approssimando):
 
-$\enspace \dfrac{1}{2}$;     $\dfrac{1}{3}$;     $\dfrac{1}{1000}$;     $\dfrac{7}{12}$;     $\dfrac{1}{99}$;     $\dfrac{1}{2}$;     $\dfrac{16}{33}$;     $\dfrac{24}{13}$;      $\dfrac{34}{11}$.
+1. $\dfrac{1}{2}$;     $\dfrac{1}{3}$;
+2. $\dfrac{1}{1000}$;     $\dfrac{7}{12}$;
+3. $\dfrac{1}{99}$;     $\dfrac{1}{2}$;
+4. $\dfrac{16}{33}$;     $\dfrac{24}{13}$.
 
 d) Nel punto a.1 dell'esercizio 1, che percentuale di quadrati ha il colore rosso? ed il colore bianco?
 
@@ -464,7 +473,7 @@ a) Calcola le percentuali richieste nei casi seguenti.
 1. In borsa una azienda vede in tre mesi il proprio titolo passare da $\text{13,5}$ a $\text{16}$ euro per azione. Di quanto è salito il titolo in percentuale? [R. $\text{18,52\%}$];
 2. Una automobile incrementa la sua velocità da $\text{80}$ a $\text{100\; Km/h}$. Di che percentuale è salita la velocità?
 3. Se durante i saldi di fine stagione spendo $\text{35 €}$ comprando una maglia che ne costava $\text{60}$, che sconto ho avuto? ed in percentuale sul prezzo?
-4. ^*^  Per fare la parmigiana di melanzane per $\text{6}$ persone bisogna utilizzare due bocconcini e mezzo di mozzarella. Che percentuale di bocconcino è questa dose? Che percentuale di bocconcino bisogna calcolare per ogni persona?
+4. ^*^  Per fare la parmigiana di melanzane per $\text{6}$ persone bisogna utilizzare due bocconcini e mezzo di mozzarella. Che percentuale di bocconcino consuma ogni persona? Che percentuale di bocconcino occorre per l'intera parmigiana?
 
 b) Calcola le quantità assolute richieste nei casi seguenti.
 
@@ -772,13 +781,13 @@ a) Calcola i seguenti quozienti di frazioni.
 4.  $\dfrac{2}{5}:4$;
 5.  $\left(-1\right):\left(-5\right)$.
 
-b) Calcola il valore delle seguenti espressioni.
+b) Individua quante e quali operazioni contiene ciascuna delle espressioni seguenti e calcolane il valore.
 
 1. $\left(\dfrac{2}{5}-\dfrac{2}{3}\right)\cdot\left(\dfrac{1}{2}-\dfrac{4}{3}\right)$;    $[R. \dfrac{2}{9}]$  
 2. $\dfrac{2}{5}\cdot\left(-\dfrac{2 \cdot 5 + 5}{4}\right)\cdot\left(-\dfrac{2}{3}\right)$;    $[R. 1]$  
 3. $\left(\dfrac{2}{3}+1\right)\cdot\left(2-\dfrac{1}{5}\right)$.     $[R. 3]$  
 
-c)^*^  Individua quante e quali operazioni contiene ciascuna delle espressioni seguenti e calcola il valore di ciascuna dei esse.
+c)^*^  Individua quante e quali operazioni contiene ciascuna delle espressioni seguenti e calcolane il valore.
 
 1. $9\left(-\dfrac{1}{10 + 5}\right)\left(-10\right)\left(-\dfrac{1 + 2 \cdot 3}{6}\right)$;     $[R. -7]$
 2. $\left(\left(-\dfrac{7}{5}\right)\left(-\dfrac{10}{21}\right)+\dfrac{11}{3}\left(-\dfrac{9}{2}\right)\right):\left(-\dfrac{19}{9}\right).$     $[R.\dfrac{15}{2}]$
@@ -939,9 +948,9 @@ g) $\dfrac{34}{25}$.    $\bullet$
 a) Scrivi le espressioni numeriche ottenute sostituendo alle lettere i numeri o le espressioni indicate tra parentesi graffe e poi calcola il loro valore (ricorda che la frazione deve essere sostituita tra parentesi tonda).
 
 1. $x^2,\ \{x=\dfrac{1}{2}\}$;
-2. $x^2,\ \{x=-\dfrac{1}{2}\}$;
-3. $-x^2,\ \{x=\dfrac{1}{2}\}$;
-4. $-x^2,\ \{x=-\dfrac{1}{2}\}$;
+2. $x^2 - \dfrac{1}{2},\ \{x=-\dfrac{1}{2}\}$;
+3. $-x^2 - \dfrac{1}{2},\ \{x=\dfrac{1}{2}\}$;
+4. ^*^ $-\dfrac{x^2}{2},\ \{x=-\dfrac{1}{2}\}$;
 
 b) Effettua le sostituzioni indicate e calcola il valore dell'espressione numerica ottenuta.
 
@@ -1259,19 +1268,19 @@ b)^*^  I pellerossa americani non usavano monete ma barattavano tra di loro gli 
 
 ## ESERCIZI DA RICORDARE
 
-#### UNITA'1 - Concetto ed uso delle Frazioni: 1.1 a1, a6
+#### UNITA'1 - Concetto ed uso delle Frazioni: 1.1 b1, c6, 1.4 a1, a2
 
-#### UNITA'2 - Frazioni equivalenti e prodotti di frazioni: 2.2 a
+#### UNITA'2 - Frazioni equivalenti e prodotti di frazioni: 2.2 a, 2.3 a2, 2.4 b1
 
-#### UNITA'3 - Le Percentuali: 3.3 b1, b2
+#### UNITA'3 - Le Percentuali: 3.2 a1, c1, 3.3 b1, b2
 
 #### UNITA'4 - Somma di frazioni: 4.3 a1, a2 
 
-#### UNITA'5 - Divisione ed espressioni con le frazioni: 5.1 b2, b3
+#### UNITA'5 - Divisione ed espressioni con le frazioni: 5.1 a3, b1, b3
 
 #### UNITA'6 - Sostituzioni: 6.1 a2, a3, b2
 
-#### UNITA'7 - Potenze con le frazioni: 7.2 a2, 7.4 a1
+#### UNITA'7 - Potenze con le frazioni: 7.2 a2, 7.3 b
 
-#### UNITA'8 - Equivalenze: 8.1 a4, 8.2 b2
+#### UNITA'8 - Equivalenze: 8.1 a4, b2, c
 

@@ -220,15 +220,21 @@ Mentre $15 : 4$ non ha risultato come numero intero.
 
 ### ESERCIZIO 4.1 - Prodotti e quozienti
 
-a) Calcola i seguenti prodotti e quozienti (quanti numeri ed operazioni contiene ciascuna espressione?):
+a) Trova quanti numeri e quante operazioni contiene ciascuna espressione e calcola il suo risultato.
 
-1. $-5\text{·}(-8);$   $-5(-8);$   $-(5);$   $-(5)8;$   $5 \cdot (-8);$   $+(5) \cdot 8;$
+1. $-5\text{·}(-8)$;   $-5(-8)$;   $-(5)$;   $-(5)8$;   $5 \cdot (-8)$;   $+(5) \cdot 8$;
 
-2. $+4\cdot 8 \cdot (-2);$   $-(-12) \cdot (-5);$   
+2. $+4\cdot 8 \cdot (-2)$;
 
-3. $(+15):(+3);\enspace (+15):(-3);$ 
+3. $-(-12) \cdot (-5)$;   
 
-4. $(-8):(+8);$   $0:(-5);$    $-(2):2$.
+4. $(+15):(+3)$;
+
+5. $(+15):(-3)$; 
+
+6. $(-8):(+8)$;
+
+7. $0:(-5)$;    $-(2):2$.
 
 b) Per ciascuna delle seguenti coppie di numeri tra parentesi scrivi il prodotto e calcola il risultato
 
@@ -681,7 +687,8 @@ Nel caso si volesse sostituire il numero positivo mantenendo il suo segno, si do
 a) Scrivi le espressioni numeriche ottenute sostituendo alle lettere i numeri indicati tra parentesi graffe e poi calcola il loro valore.
 
 1. $x^2,\ \{x=2\};$     $x^2,\ \{x=-2\};$     $-x^2,\ \{x=2\};$     $-x^2,\ \{x=-2\};$
-2. $-2 \cdot x + x^2 + 1,\ \{x=2\}$;     $-2x + x^2 + 1,\ \{x=-2\}$.
+2. $-2 \cdot x + x^2 + 1,\ \{x=2\}$;
+3. $-2x + x^2 + 1,\ \{x=-2\}$.
 
 b) Scrivi le espressioni numeriche ottenute sostituendo alle lettere i numeri indicati tra parentesi e poi calcola il loro valore (ogni sostituzione riguarda due lettere).
 
@@ -1042,7 +1049,8 @@ La sostituzione va fatta tra parentesi e l'espressione risultante, numerica, pu�
 a) Scrivi le espressioni numeriche ottenute sostituendo alle lettere le espressioni indicate tra parentesi graffe e poi calcola il loro valore.
 
 1. $x^2,\ \{x=1 + 1\};$     $x^2,\ \{x=-4 + 2\};$
-2. $-2 \cdot x + x^2 + 1,\ \{x=2 \cdot 3\}$;     $-2x + x^2 + 1,\ \{x=-2 \cdot 3 + 1\}$.
+2. $-2 \cdot x + x^2 + 1,\ \{x=2 \cdot 3\}$;
+3. $-2x + x^2 + 1,\ \{x=-2 \cdot 3 + 1\}$.
 
 b) Scrivi le espressioni numeriche ottenute sostituendo alle lettere i numeri indicati tra parentesi e poi calcola il loro valore (ogni sostituzione riguarda due lettere).
 
@@ -1053,12 +1061,12 @@ b) Scrivi le espressioni numeriche ottenute sostituendo alle lettere i numeri in
 
 ## ESERCIZI DA RICORDARE
 
-#### UNITA'4 - Prodotto e quoziente tra numeri interi: 4.1 a2, a4
+#### UNITA'4 - Prodotto e quoziente tra numeri interi: 4.1 a3, b1
 
-#### UNITA'5 - Espressioni tra numeri interi: 5.1 a2, b1, b3, c4, c6
+#### UNITA'5 - Espressioni tra numeri interi: 5.1 a2, 5.2 b1, b2, c4, c6
 
 #### UNITA'7 - Sostituzioni con i numeri interi: 7.1 a2, b2
 
-#### UNITA'8 - Potenze e loro proprietà: 8.1 b2, b3, 8.3 b3
+#### UNITA'8 - Potenze e loro proprietà: 8.1 b2, b3, 8.3 b2, b4
 
-#### UNITA'9 - Sostituzioni con espressioni intere: 9.1 a2
+#### UNITA'9 - Sostituzioni con espressioni intere: 9.1 a2, a3
